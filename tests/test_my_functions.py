@@ -5,6 +5,10 @@ def test_add():
     result = my_functions.add(1, 4)
     assert result == 5
 
+def test_add_strings():
+    result = my_functions.add("Hello, ", "World!")
+    assert result == "Hello, World!"
+
 def test_divide():
     result = my_functions.divide(10, 2)
     assert result == 5
