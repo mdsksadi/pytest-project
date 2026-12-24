@@ -18,3 +18,5 @@ class TestCircle:
     def test_perimeter(self):
         assert self.circle.perimeter() == 2 * math.pi * self.circle.radius  # Check if the perimeter is calculated correctly
 
+    def test_not_same_area_rectangle(self, my_rectangle):
+        assert self.circle.area() != my_rectangle.area()      # Check if the area of the circle is not equal to the area of the rectangle
