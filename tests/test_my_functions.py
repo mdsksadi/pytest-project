@@ -18,6 +18,7 @@ def test_divide_by_zero():
     with pytest.raises(ValueError):
         my_functions.divide(10, 0)
 
+@pytest.mark.slow
 def test_very_slow():
     time.sleep(5)
     result = my_functions.divide(10, 2)
