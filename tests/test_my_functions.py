@@ -23,3 +23,8 @@ def test_very_slow():
     time.sleep(5)
     result = my_functions.divide(10, 2)
     assert result == 5
+
+@pytest.mark.skip(reason="Skipping this test for demonstration purposes")
+def test_broken_add():
+    result = my_functions.add(1, 4)
+    assert result == 6  # This assertion is intentionally incorrect to demonstrate a failing test
