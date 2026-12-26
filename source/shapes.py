@@ -47,3 +47,9 @@ class Rectangle(Shape):
 
     def perimeter(self):
         return 2 * (self.width + self.height)
+
+class Square(Rectangle):
+
+    # The __init__ method initializes a Square object with a specified side length. It calls the superclass constructor to set both the width and height attributes to the same value, effectively creating a square shape.
+    def __init__(self, side_length):
+        super().__init__(side_length, side_length)
