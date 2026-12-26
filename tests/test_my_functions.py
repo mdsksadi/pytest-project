@@ -28,3 +28,8 @@ def test_very_slow():
 def test_broken_add():
     result = my_functions.add(1, 4)
     assert result == 6  # This assertion is intentionally incorrect to demonstrate a failing test
+
+@pytest.mark.xfail(reason="We know we cannot divide by zero, so we expect this test to fail")
+def test_divide_by_zero_xfail():
+    result = my_functions.divide(10, 0)
+    assert result == 5  # This assertion is intentionally incorrect to demonstrate an expected failure
